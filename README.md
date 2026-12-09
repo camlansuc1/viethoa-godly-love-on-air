@@ -1,7 +1,5 @@
 # VIỆT HÓA — GODLY LOVE ON AIR
 
-![Việt Hóa Godly Love On Air](./bg.jpg)
-
 Công cụ cài đặt và cập nhật bản Việt Hóa cho game **Godly Love On Air**.
 
 ## Tải xuống
