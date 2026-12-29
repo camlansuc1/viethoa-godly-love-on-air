@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/camlansuc1/viethoa-godly-love-on-air/releases/download/v1.0.1/patch_v1.0.1.zip",
-  "changelog": "- Cập nhật dữ liệu Việt Hóa mới theo bản cập nhật game ngày 15/12/2026\n- Bổ sung cốt truyện C02 SSR 007 (Years of Remembrance) và các mục UI, kỹ năng, vật phẩm mới",
+  "version": "1.0.2",
+  "download_url": "https://github.com/camlansuc1/viethoa-godly-love-on-air/releases/download/v1.0.2/patch_v1.0.2.zip",
+  "changelog": "- Cập nhật dữ liệu Việt Hóa mới theo bản cập nhật game ngày 29/12/2026 (551 dòng mới & chỉnh sửa)\n- Bổ sung cốt truyện C01 SSR 008 (Lovestream - Ryut), C02 SR 005 (Written Years - Psion), chỉnh sửa lời thoại các cảnh cũ và các mục UI, kỹ năng, vật phẩm, Fan Club mới",
   "bg_url": "https://raw.githubusercontent.com/camlansuc1/viethoa-godly-love-on-air/main/bg.jpg",
   "bg_version": "1"
 }
